@@ -1,0 +1,64 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  box-sizing: border-box;
+  
+}
+
+h1{
+  color: var(--White-100, #FFF);
+text-shadow: 0 4px 24px rgba(0, 0, 0, 0.40);
+
+/* DESKTOP/H1 */
+font-family: "Bebas Neue";
+font-size: 110px;
+font-style: normal;
+font-weight: 400;
+line-height: 110px; /* 91.667% */
+}
+h5{
+  color: var(--White-100, #FFF);
+
+/* DESKTOP/H5 */
+font-family: "Bebas Neue";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: 40px; /* 125% */
+}
+.dsMain{
+  background-color: #000F1D;
+  height: 900px;
+}
+.dsMainCon{
+   width: 1248px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.dsTextContentCon{
+  width: 74%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  z-index: 0;
+}
+.dsModelCon{
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1;
+}
+.dsGlitchCon{
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  width: 100%;
+  z-index: 1;
+}
